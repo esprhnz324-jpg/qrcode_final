@@ -1,0 +1,104 @@
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --bg: #f5f4f0;
+            --surface: #ffffff;
+            --border: #e4e2db;
+            --text: #1a1916;
+            --text-3: #9c9890;
+            --accent: #2a5c45;
+            --accent-light: #e8f2ed;
+            --accent-text: #1e4433;
+            --radius: 8px;
+            --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Jost', sans-serif;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding-bottom: 80px;
+        }
+
+        .wrap {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        /* Header */
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+
+        .header-inner {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0 32px;
+            display: flex;
+            align-items: center;
+            height: 64px;
+        }
+
+        .brand {
+            text-decoration: none;
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--text);
+        }
+
+        .brand-sub {
+            font-size: 11px;
+            color: var(--text-3);
+            text-transform: uppercase;
+        }
+
+        .content {
+            padding-top: 40px;
+        }
+
+        /* alert */
+        .alert {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 18px;
+            border-radius: var(--radius);
+            font-size: 14px;
+            margin-bottom: 28px;
+            border: 1px solid;
+        }
+
+        .alert-success {
+            background: var(--accent-light);
+            border-color: rgba(42, 92, 69, 0.25);
+            color: var(--accent-text);
+        }
+
+        .alert-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            background: var(--accent);
+            color: white;
+        }
+
+        @media (max-width: 640px) {
+            .header-inner { padding: 0 16px; }
+            .wrap { padding: 0 16px; }
+            .content { padding-top: 28px; }
+        }
